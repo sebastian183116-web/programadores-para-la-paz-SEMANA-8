@@ -1,0 +1,5 @@
+El comando "uname -a" muestra información general del sistema operativo, incluyendo el nombre del kernel, la versión, la arquitectura del procesador y el nombre del equipo (hostname). Esto permite identificar qué sistema y versión está corriendo en el servidor.
+
+El comando "whoami" muestra el nombre del usuario que está actualmente conectado en la terminal. Esto es útil para saber con qué permisos se están ejecutando los comandos.
+
+Conocer esta información del sistema es muy útil cuando se administra un servidor porque permite verificar la compatibilidad del software, identificar si se tienen los permisos adecuados para realizar ciertas tareas, y diagnosticar problemas relacionados con la versión del sistema operativo o del kernel. Además, ayuda a mantener un control sobre quién accede y qué cambios se realizan en el entorno del servidor.
